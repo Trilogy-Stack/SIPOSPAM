@@ -24,7 +24,6 @@ export default function PublikLayout({ children }) {
         {children}
       </main>
 
-      ```jsx
       {/* Footer */}
       <footer className="w-full bg-[#3F5F6B] text-white">
         <div
